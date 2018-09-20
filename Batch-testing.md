@@ -1,0 +1,1 @@
+There are scripts available in the scripts folder to run several tests in one go.
